@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitCore Gym - Transform Your Body. Own Your Strength.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!----------------------------------------------------------------- Topbar ----------------------------------------------------->
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar-content">
+                <div class="topbar-info">
+                    <span>📞 (555) 123-4567</span>
+                    <span>🕒 Open 24/7</span>
+                </div>
+                <a href="#" class="topbar-cta" onclick="openModal('trialModal')">Free Trial</a>
+            </div>
+        </div>
+    </div>
+
+    <!-------------------------------------------------------------------- Header ----------------------------------------------------->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">FitCore</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#trainers">Trainers</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#" class="nav-cta" onclick="openModal('trialModal')">Start Free Trial</a>
+                <button class="mobile-menu-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!---------------------------------------------------------- Hero Section ------------------------------------------------------------>
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Body. Own Your Strength.</h1>
+                <p>Personalized coaching, world-class equipment, community-driven classes. Try your first session free.</p>
+                <div class="hero-ctas">
+                    <a href="#" class="btn-primary" onclick="openModal('trialModal')">Start Free Trial</a>
+                    <a href="#programs" class="btn-secondary">View Programs</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <span>✓</span>
+                        <span>Certified Trainers</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span>✓</span>
+                        <span>24/7 Access</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span>✓</span>
+                        <span>30-day Moneyback</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Strip -->
+    <section class="value-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">💪</div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one coaching tailored to your goals and fitness level</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Group Classes</h3>
+                    <p>High-energy classes that motivate and challenge you</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🥗</div>
+                    <h3>Nutrition Plans</h3>
+                    <p>Custom meal plans designed to fuel your transformation</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🕒</div>
+                    <h3>24/7 Access</h3>
+                    <p>Train on your schedule with round-the-clock facility access</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--------------------------------------------------------------- Programs Section ------------------------------------------------->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Programs</h2>
+                <p>Choose from our diverse range of fitness programs designed to help you reach your goals</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card" onclick="openModal('strengthModal')">
+                    <div class="program-icon">🏋️</div>
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and increase power with our comprehensive strength programs</p>
+                    <ul class="program-features">
+                        <li>Progressive overload training</li>
+                        <li>Olympic lifting techniques</li>
+                        <li>Powerlifting fundamentals</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="program-card" onclick="openModal('hiitModal')">
+                    <div class="program-icon">⚡</div>
+                    <h3>HIIT Blast</h3>
+                    <p>30-min high intensity sessions to burn fat fast. Best for busy schedules.</p>
+                    <ul class="program-features">
+                        <li>Maximum calorie burn</li>
+                        <li>Improved cardiovascular health</li>
+                        <li>Time-efficient workouts</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="program-card" onclick="openModal('yogaModal')">
+                    <div class="program-icon">🧘</div>
+                    <h3>Yoga & Mindfulness</h3>
+                    <p>Find balance and flexibility through our comprehensive yoga programs</p>
+                    <ul class="program-features">
+                        <li>Improved flexibility</li>
+                        <li>Stress reduction</li>
+                        <li>Mind-body connection</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="program-card" onclick="openModal('cardioModal')">
+                    <div class="program-icon">❤️</div>
+                    <h3>Cardio Conditioning</h3>
+                    <p>Boost your endurance and heart health with varied cardio workouts</p>
+                    <ul class="program-features">
+                        <li>Heart health improvement</li>
+                        <li>Endurance building</li>
+                        <li>Fat burning focus</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="program-card" onclick="openModal('weightLossModal')">
+                    <div class="program-icon">📉</div>
+                    <h3>Weight Loss</h3>
+                    <p>Comprehensive program combining exercise and nutrition for sustainable results</p>
+                    <ul class="program-features">
+                        <li>Personalized meal plans</li>
+                        <li>Metabolic training</li>
+                        <li>Progress tracking</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="program-card" onclick="openModal('rehabModal')">
+                    <div class="program-icon">🏥</div>
+                    <h3>Rehabilitation</h3>
+                    <p>Safe, effective programs for injury recovery and prevention</p>
+                    <ul class="program-features">
+                        <li>Injury prevention</li>
+                        <li>Mobility improvement</li>
+                        <li>Pain management</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-------------------------------------------------------------------- Trainers Section -------------------------------------------------->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Expert Trainers</h2>
+                <p>Our certified professionals are here to guide you every step of the way</p>
+            </div>
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-photo">👨‍💼</div>
+                    <h3>Mike Johnson</h3>
+                    <div class="trainer-specialty">Strength & Conditioning</div>
+                    <p>10+ years experience in powerlifting and strength training. Certified NASM trainer.</p>
+                    <a href="#" class="btn-primary" onclick="openModal('bookingModal')">Book Session</a>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-photo">👩‍💼</div>
+                    <h3>Sarah Chen</h3>
+                    <div class="trainer-specialty">HIIT & Weight Loss</div>
+                    <p>Specializes in high-intensity training and metabolic conditioning. 8 years experience.</p>
+                    <a href="#" class="btn-primary" onclick="openModal('bookingModal')">Book Session</a>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-photo">👨‍💼</div>
+                    <h3>David Rodriguez</h3>
+                    <div class="trainer-specialty">Yoga & Flexibility</div>
+                    <p>Certified yoga instructor with expertise in mindfulness and mobility training.</p>
+                    <a href="#" class="btn-primary" onclick="openModal('bookingModal')">Book Session</a>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-photo">👩‍💼</div>
+                    <h3>Emma Thompson</h3>
+                    <div class="trainer-specialty">Rehabilitation</div>
+                    <p>Physical therapy background with focus on injury prevention and recovery.</p>
+                    <a href="#" class="btn-primary" onclick="openModal('bookingModal')">Book Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-------------------------------------------------------------- Pricing Section -------------------------------------------------->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Plan</h2>
+                <p>Flexible membership options to fit your lifestyle and budget</p>
+            </div>
+            <div class="pricing-toggle">
+                <span>Monthly</span>
+                <div class="toggle-switch" id="pricingToggle" onclick="togglePricing()">
+                    <div class="toggle-slider"></div>
+                </div>
+                <span>Yearly <span style="color: var(--accent); font-weight: 600;">(Save 20%)</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price" id="basicPrice">$29</div>
+                    <div class="price-period">per month</div>
+                    <ul class="pricing-features">
+                        <li>24/7 gym access</li>
+                        <li>Basic equipment usage</li>
+                        <li>Locker room access</li>
+                        <li>Mobile app access</li>
+                    </ul>
+                    <a href="#" class="btn-primary" onclick="openModal('signupModal')">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Pro</h3>
+                    <div class="price" id="proPrice">$59</div>
+                    <div class="price-period">per month</div>
+                    <ul class="pricing-features">
+                        <li>Everything in Basic</li>
+                        <li>Group classes included</li>
+                        <li>2 personal training sessions</li>
+                        <li>Nutrition consultation</li>
+                        <li>Guest passes (2/month)</li>
+                    </ul>
+                    <a href="#" class="btn-primary" onclick="openModal('signupModal')">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Elite</h3>
+                    <div class="price" id="elitePrice">$99</div>
+                    <div class="price-period">per month</div>
+                    <ul class="pricing-features">
+                        <li>Everything in Pro</li>
+                        <li>Unlimited personal training</li>
+                        <li>Custom meal plans</li>
+                        <li>Priority class booking</li>
+                        <li>Unlimited guest passes</li>
+                        <li>Massage therapy included</li>
+                    </ul>
+                    <a href="#" class="btn-primary" onclick="openModal('signupModal')">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------------------------------------------- Testimonials Section ------------------------------------------------------->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>Real results from real members</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"I've lost 30 pounds and gained so much confidence. The trainers here are incredible and the community is so supportive!"</div>
+                    <div class="testimonial-author">- Jessica M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"Best gym I've ever joined. The equipment is top-notch and the HIIT classes are challenging but fun. Highly recommend!"</div>
+                    <div class="testimonial-author">- Marcus T.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <div class="testimonial-text">"The personal training program helped me recover from my injury and get stronger than ever. Thank you FitCore!"</div>
+                    <div class="testimonial-author">- Linda K.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!---------------------------------------------------------- Contact Section -------------------------------------------------------------->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to start your fitness journey? Contact us today!</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" onsubmit="submitContactForm(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Visit Our Gym</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Address</strong><br>
+                            123 Fitness Street<br>
+                            Wellness City, WC 12345
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone</strong><br>
+                            (555) 123-4567
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            info@fitcoregym.com
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <strong>Hours</strong><br>
+                            24/7 Access Available<br>
+                            Staff: Mon-Fri 6AM-10PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------------------- Footer --------------------------------------------------------------->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>FitCore Gym</h4>
+                    <p>Transform your body, own your strength. Join our community of fitness enthusiasts today.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#programs">Programs</a>
+                    <a href="#trainers">Trainers</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <a href="#">Strength Training</a>
+                    <a href="#">HIIT Classes</a>
+                    <a href="#">Yoga</a>
+                    <a href="#">Personal Training</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FitCore Gym. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="trialModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('trialModal')">&times;</button>
+            <h2>Start Your Free Trial</h2>
+            <p>Experience FitCore for 7 days completely free!</p>
+            <form onsubmit="submitTrialForm(event)">
+                <div class="form-group">
+                    <label for="trialName">Full Name</label>
+                    <input type="text" id="trialName" required>
+                </div>
+                <div class="form-group">
+                    <label for="trialEmail">Email</label>
+                    <input type="email" id="trialEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="trialPhone">Phone</label>
+                    <input type="tel" id="trialPhone" required>
+                </div>
+                <button type="submit" class="btn-primary">Start Free Trial</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('bookingModal')">&times;</button>
+            <h2>Book a Training Session</h2>
+            <form onsubmit="submitBookingForm(event)">
+                <div class="form-group">
+                    <label for="bookingName">Full Name</label>
+                    <input type="text" id="bookingName" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookingEmail">Email</label>
+                    <input type="email" id="bookingEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookingPhone">Phone</label>
+                    <input type="tel" id="bookingPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="preferredTrainer">Preferred Trainer</label>
+                    <select id="preferredTrainer">
+                        <option>Mike Johnson - Strength</option>
+                        <option>Sarah Chen - HIIT</option>
+                        <option>David Rodriguez - Yoga</option>
+                        <option>Emma Thompson - Rehab</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Book Session</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('signupModal')">&times;</button>
+            <h2>Join FitCore Today</h2>
+            <form onsubmit="submitSignupForm(event)">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Phone</label>
+                    <input type="tel" id="signupPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="membershipPlan">Membership Plan</label>
+                    <select id="membershipPlan">
+                        <option>Basic - $29/month</option>
+                        <option>Pro - $59/month</option>
+                        <option>Elite - $99/month</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Join Now</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
